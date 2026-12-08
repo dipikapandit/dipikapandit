@@ -61,10 +61,9 @@ I'm a CSIT student exploring where clean design, software, and the internet meet
 ---
 
 ### <a id="activity"></a> `$ github_activity`
+![GitHub Stats](./profile/stats.svg)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dipikapandit&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F7C843&icon_color=F7C843)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dipikapandit&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F7C843)
+![Top Languages](./profile/top-langs.svg)
 
 ---
 
