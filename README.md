@@ -14,14 +14,14 @@ I'm a CSIT student exploring where clean design, software, and the internet meet
 
 ---
 <p align="center">
-  <a href="#whoami">ABOUT</a> •
-  <a href="#currently_working_on">PROJECTS</a> •
-  <a href="#tech_stack">STACK</a> •
-  <a href="#github_activity">ACTIVITY</a> •
-  <a href="#lets_connect">CONTACT</a>
+  <a href="#about">ABOUT</a> •
+  <a href="#projects">PROJECTS</a> •
+  <a href="#stack">STACK</a> •
+  <a href="#activity">ACTIVITY</a> •
+  <a href="#contact">CONTACT</a>
 </p>
 
-### `$ whoami`
+### <a id="about"></a> `$ whoami`
 
 -  **Design roots:** Started in graphic & UI/UX design, stayed for the problem-solving.
 -  **Current focus:** Software development, CS fundamentals, and blockchain.
@@ -32,7 +32,7 @@ I'm a CSIT student exploring where clean design, software, and the internet meet
 
 ---
 
-### `$ currently_working_on`
+### <a id="projects"></a> `$ currently_working_on`
 
 | **Project** | **What it does** | **Status** |
 |---|---|---|
@@ -42,7 +42,7 @@ I'm a CSIT student exploring where clean design, software, and the internet meet
 
 ---
 
-### `$ tech_stack`
+### <a id="stack"></a> `$ tech_stack`
 
 **Languages & Dev**
 
@@ -60,11 +60,25 @@ I'm a CSIT student exploring where clean design, software, and the internet meet
 
 ---
 
-### `$ github_activity`
+### <a id="activity"></a> `$ github_activity`
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dipikapandit&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F7C843&icon_color=F7C843)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dipikapandit&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F7C843)
+
+---
+
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/dipikapandit/dipikapandit/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/dipikapandit/dipikapandit/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/dipikapandit/dipikapandit/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
 
 ---
 
@@ -77,7 +91,7 @@ I'm a CSIT student exploring where clean design, software, and the internet meet
 
 ---
 
-### `$ let's_connect`
+### <a id="contact"></a> `$ let's_connect`
 
 Always down for interesting conversations, design-meets-dev collabs, or building something new.
 
