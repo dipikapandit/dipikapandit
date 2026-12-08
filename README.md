@@ -1,16 +1,94 @@
-## Hi there 👋
+# `> hey, i'm dipika!` ⚡
 
-<!--
-**dipikapandit/dipikapandit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```text
+     /\_/\
+    ( o.o )     loading creativity...
+     > ^ <
+```
 
-Here are some ideas to get you started:
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=F7C843&center=false&vCenter=true&width=500&lines=designer+by+practice;builder+by+curiosity;learning+blockchain+one+block+at+a+time;professional+overthinker+by+default)](https://git.io/typing-svg)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a CSIT student exploring where clean design, software, and the internet meet.  I like making things from scratch, breaking them in the process, and learning how they actually work.
+
+![Profile Views](https://komarev.com/ghpvc/?username=dipikapandit&color=F7C843&style=flat-square&label=PROFILE+VIEWS)
+
+---
+<p align="center">
+  <a href="#whoami">ABOUT</a> •
+  <a href="#currently_working_on">PROJECTS</a> •
+  <a href="#tech_stack">STACK</a> •
+  <a href="#github_activity">ACTIVITY</a> •
+  <a href="#lets_connect">CONTACT</a>
+</p>
+
+### `$ whoami`
+
+-  **Design roots:** Started in graphic & UI/UX design, stayed for the problem-solving.
+-  **Current focus:** Software development, CS fundamentals, and blockchain.
+-  **Building with:** Python, C/C++, and exploring Solana.
+-  **Always in the lab:** Drawn to open source, Web3, and interesting internet-native tools.
+
+**Status:** somewhere between `git commit` and `git what-did-I-break`.
+
+---
+
+### `$ currently_working_on`
+
+| **Project** | **What it does** | **Status** |
+|---|---|---|
+| **Bitcoin in Python** | Building a blockchain from scratch to understand consensus and cryptography | 🛠️ Building |
+| **ShaftScan** | A smart PDF extractor built to tame dense college lecture notes | 🧪 Experimenting |
+| **Solana experiments** | Exploring on-chain development and Web3 ideas | 🌱 Learning |
+
+---
+
+### `$ tech_stack`
+
+**Languages & Dev**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+**Design & Creative**
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+![Affinity](https://img.shields.io/badge/Affinity-7E4DD2?style=flat-square&logo=affinity&logoColor=white)
+
+---
+
+### `$ github_activity`
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dipikapandit&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F7C843&icon_color=F7C843)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dipikapandit&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F7C843)
+
+---
+
+### `$ outside_the_terminal`
+
+-  Sketching interfaces, posters, and visual systems.
+-  Falling down documentary rabbit holes.
+-  Hanging out in tech communities and shipping side projects.
+-  Collecting interesting ideas and figuring out what to build next.
+
+---
+
+### `$ let's_connect`
+
+Always down for interesting conversations, design-meets-dev collabs, or building something new.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-visit-F7C843?style=for-the-badge&logo=firefox&logoColor=black)](https://dipikapandit.com.np)
+[![GitHub](https://img.shields.io/badge/GitHub-follow-181717?style=for-the-badge&logo=github)](https://github.com/dipikapandit)
+
+```text
+01000111 01001101  // GM
+
+thanks for stopping by.
+now go build something cool.
+
+[ system.out.println("see you around!"); ]
+```
